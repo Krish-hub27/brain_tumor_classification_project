@@ -4,8 +4,6 @@ This project uses Deep Learning and TensorFlow to classify brain tumors from MRI
 
 ## Technologies Used
 - Python
-- TensorFlow
-- Keras
 - NumPy
 - Matplotlib
 - Google Colab
